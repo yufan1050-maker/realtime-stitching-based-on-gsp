@@ -1,0 +1,460 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{828810A1-6A66-35AD-8EFD-CDD5D5AB743D}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <VcpkgEnabled>false</VcpkgEnabled>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>ges_stitching</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v145</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="do_not_import_user.props" Condition="exists('do_not_import_user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ges_stitching.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">ges_stitching</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ges_stitching.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">ges_stitching</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ges_stitching.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">ges_stitching</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ges_stitching.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">ges_stitching</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/opencv4" /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/eigen3" /FS</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"D:\Program Files\powerShell\7\pwsh.exe" -noprofile -executionpolicy Bypass -file D:/scoop/apps/vcpkg/current/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Debug/ges_stitching.exe -installedDir D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/debug/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>vcpkg_installed\x64-windows\debug\lib\opencv_stitching4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_highgui4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_ximgproc4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_xfeatures2d4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_ml4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_shape4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_videoio4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_imgcodecs4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_video4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_dnn4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_calib3d4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_features2d4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_imgproc4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_flann4d.lib;vcpkg_installed\x64-windows\debug\lib\opencv_core4d.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Debug/ges_stitching.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Debug/ges_stitching.pdb</ProgramDataBaseFile>
+      <ProgramDatabaseFile>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Debug/ges_stitching.pdb</ProgramDatabaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/opencv4" /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/eigen3"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"D:\Program Files\powerShell\7\pwsh.exe" -noprofile -executionpolicy Bypass -file D:/scoop/apps/vcpkg/current/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Release/ges_stitching.exe -installedDir D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>vcpkg_installed\x64-windows\lib\opencv_stitching4.lib;vcpkg_installed\x64-windows\lib\opencv_highgui4.lib;vcpkg_installed\x64-windows\lib\opencv_ximgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_xfeatures2d4.lib;vcpkg_installed\x64-windows\lib\opencv_ml4.lib;vcpkg_installed\x64-windows\lib\opencv_shape4.lib;vcpkg_installed\x64-windows\lib\opencv_videoio4.lib;vcpkg_installed\x64-windows\lib\opencv_imgcodecs4.lib;vcpkg_installed\x64-windows\lib\opencv_video4.lib;vcpkg_installed\x64-windows\lib\opencv_dnn4.lib;vcpkg_installed\x64-windows\lib\opencv_calib3d4.lib;vcpkg_installed\x64-windows\lib\opencv_features2d4.lib;vcpkg_installed\x64-windows\lib\opencv_imgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_flann4.lib;vcpkg_installed\x64-windows\lib\opencv_core4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Release/ges_stitching.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/Release/ges_stitching.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/opencv4" /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/eigen3"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"D:\Program Files\powerShell\7\pwsh.exe" -noprofile -executionpolicy Bypass -file D:/scoop/apps/vcpkg/current/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/MinSizeRel/ges_stitching.exe -installedDir D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>vcpkg_installed\x64-windows\lib\opencv_stitching4.lib;vcpkg_installed\x64-windows\lib\opencv_highgui4.lib;vcpkg_installed\x64-windows\lib\opencv_ximgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_xfeatures2d4.lib;vcpkg_installed\x64-windows\lib\opencv_ml4.lib;vcpkg_installed\x64-windows\lib\opencv_shape4.lib;vcpkg_installed\x64-windows\lib\opencv_videoio4.lib;vcpkg_installed\x64-windows\lib\opencv_imgcodecs4.lib;vcpkg_installed\x64-windows\lib\opencv_video4.lib;vcpkg_installed\x64-windows\lib\opencv_dnn4.lib;vcpkg_installed\x64-windows\lib\opencv_calib3d4.lib;vcpkg_installed\x64-windows\lib\opencv_features2d4.lib;vcpkg_installed\x64-windows\lib\opencv_imgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_flann4.lib;vcpkg_installed\x64-windows\lib\opencv_core4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/MinSizeRel/ges_stitching.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/MinSizeRel/ges_stitching.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/opencv4" /external:I "D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/include/eigen3"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;H5_BUILT_AS_DYNAMIC_LIB;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\zyf\cursorWorkspace\GES-GSP-Plus\code;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\opencv4;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\include\eigen3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PostBuildEvent>
+      <Message></Message>
+      <Command>setlocal
+"D:\Program Files\powerShell\7\pwsh.exe" -noprofile -executionpolicy Bypass -file D:/scoop/apps/vcpkg/current/scripts/buildsystems/msbuild/applocal.ps1 -targetBinary D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/RelWithDebInfo/ges_stitching.exe -installedDir D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/vcpkg_installed/x64-windows/bin -OutVariable out
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PostBuildEvent>
+    <Link>
+      <AdditionalDependencies>vcpkg_installed\x64-windows\lib\opencv_stitching4.lib;vcpkg_installed\x64-windows\lib\opencv_highgui4.lib;vcpkg_installed\x64-windows\lib\opencv_ximgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_xfeatures2d4.lib;vcpkg_installed\x64-windows\lib\opencv_ml4.lib;vcpkg_installed\x64-windows\lib\opencv_shape4.lib;vcpkg_installed\x64-windows\lib\opencv_videoio4.lib;vcpkg_installed\x64-windows\lib\opencv_imgcodecs4.lib;vcpkg_installed\x64-windows\lib\opencv_video4.lib;vcpkg_installed\x64-windows\lib\opencv_dnn4.lib;vcpkg_installed\x64-windows\lib\opencv_calib3d4.lib;vcpkg_installed\x64-windows\lib\opencv_features2d4.lib;vcpkg_installed\x64-windows\lib\opencv_imgproc4.lib;vcpkg_installed\x64-windows\lib\opencv_flann4.lib;vcpkg_installed\x64-windows\lib\opencv_core4.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/RelWithDebInfo/ges_stitching.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/RelWithDebInfo/ges_stitching.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/zyf/cursorWorkspace/GES-GSP-Plus/code/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\scoop\apps\cmake\current\bin\cmake.exe -SD:/zyf/cursorWorkspace/GES-GSP-Plus/code -BD:/zyf/cursorWorkspace/GES-GSP-Plus/code/build --check-stamp-file D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFile.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFileCXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckLibraryExists.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindHDF5.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindLibArchive.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindTIFF.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindThreads.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindZLIB.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\scoop\apps\vcpkg\current\scripts\buildsystems\vcpkg.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCXXCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeRCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeSystem.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\cmake.verify_globs;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3ConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libarchive\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/zyf/cursorWorkspace/GES-GSP-Plus/code/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\scoop\apps\cmake\current\bin\cmake.exe -SD:/zyf/cursorWorkspace/GES-GSP-Plus/code -BD:/zyf/cursorWorkspace/GES-GSP-Plus/code/build --check-stamp-file D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFile.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFileCXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckLibraryExists.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindHDF5.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindLibArchive.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindTIFF.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindThreads.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindZLIB.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\scoop\apps\vcpkg\current\scripts\buildsystems\vcpkg.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCXXCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeRCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeSystem.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\cmake.verify_globs;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3ConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libarchive\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/zyf/cursorWorkspace/GES-GSP-Plus/code/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\scoop\apps\cmake\current\bin\cmake.exe -SD:/zyf/cursorWorkspace/GES-GSP-Plus/code -BD:/zyf/cursorWorkspace/GES-GSP-Plus/code/build --check-stamp-file D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFile.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFileCXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckLibraryExists.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindHDF5.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindLibArchive.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindTIFF.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindThreads.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindZLIB.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\scoop\apps\vcpkg\current\scripts\buildsystems\vcpkg.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCXXCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeRCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeSystem.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\cmake.verify_globs;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3ConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libarchive\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/zyf/cursorWorkspace/GES-GSP-Plus/code/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\scoop\apps\cmake\current\bin\cmake.exe -SD:/zyf/cursorWorkspace/GES-GSP-Plus/code -BD:/zyf/cursorWorkspace/GES-GSP-Plus/code/build --check-stamp-file D:/zyf/cursorWorkspace/GES-GSP-Plus/code/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCXXInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeCommonLanguageInclude.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeDependentOption.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeFindDependencyMacro.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeGenericSystem.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeInitializeConfigs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeLanguageInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeRCInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CMakeSystemSpecificInitialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckCXXSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFile.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckIncludeFileCXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\CheckLibraryExists.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\CMakeCommonCompilerMacros.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Compiler\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindHDF5.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindLibArchive.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageHandleStandardArgs.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindPackageMessage.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindTIFF.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindThreads.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\FindZLIB.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCXXLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CMakeCommonLinkerInformation.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Internal\CheckSourceCompiles.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Linker\MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Linker\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-Initialize.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-C.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC-CXX.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows-MSVC.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\Windows.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\Platform\WindowsPaths.cmake;D:\scoop\apps\cmake\current\share\cmake-4.2\Modules\SelectLibraryConfigurations.cmake;D:\scoop\apps\vcpkg\current\scripts\buildsystems\vcpkg.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeCXXCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeRCCompiler.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\4.2.0\CMakeSystem.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\cmake.verify_globs;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\WebP\WebPTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\absl\abslTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\CURLTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\curl\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3ConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\eigen3\Eigen3Targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\hdf5-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\hdf5\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\leptonica\LeptonicaTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libaec\libaec-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\libarchive\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\opencv4\OpenCVModules.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\openjpeg\OpenJPEGTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config-version.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-generate.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-module.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-options.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\protobuf-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\protobuf\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\quirc\quirc-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfig.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractConfigVersion.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tesseract\TesseractTargets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\tiff\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-config.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-debug.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets-release.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\utf8_range\utf8_range-targets.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\vcpkg_installed\x64-windows\share\zlib\vcpkg-cmake-wrapper.cmake;D:\zyf\cursorWorkspace\GES-GSP-Plus\code\vcpkg.json;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Debugger\ColorMap.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Debugger\ErrorController.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Debugger\ImageDebugger.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Feature\FeatureController.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Feature\ImageData.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Feature\MultiImage.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Mesh\Mesh2D.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Mesh\MeshGrid.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Mesh\MeshOptimization.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Stitching\APAP_Stitching.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Stitching\NISwGSP_Stitching.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Stitching\Parameter.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\Blending.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\EdgeDetection.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\InputParser.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\Statistics.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\Thin.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\Transform.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\Util\VideoRecorder.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\lsd.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\main.cpp" />
+    <ClCompile Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\stitch.cpp" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\zyf\cursorWorkspace\GES-GSP-Plus\code\build\ZERO_CHECK.vcxproj">
+      <Project>{43CCF1D7-FFE1-34EE-93B5-CFCE97792EE7}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

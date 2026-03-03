@@ -1,0 +1,6 @@
+CompileFlags:
+  Add:
+  - "-std=c++17"
+  - "-ID:\\zyf\\cursorWorkspace\\GES-GSP-Plus\\code"
+  - "-ID:\\zyf\\cursorWorkspace\\GES-GSP-Plus\\code\\build\\vcpkg_installed\\x64-windows\\include\\opencv4"
+  - "-ID:\\zyf\\cursorWorkspace\\GES-GSP-Plus\\code\\build\\vcpkg_installed\\x64-windows\\include"
