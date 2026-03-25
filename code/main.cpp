@@ -2,10 +2,16 @@
 #include "./Feature/MultiImages.h"
 #include "./Stitching/NISwGSP_Stitching.h"
 #include "./Util/VideoRecorder.cpp"
+#include "opencv2/core.hpp"
+#include "opencv2/highgui.hpp"
+#include "opencv2/imgproc.hpp"
+#include "opencv2/videoio.hpp"
+#include <chrono>
 #include <condition_variable>
 #include <iostream>
 #include <numeric>
 #include <optional>
+#include <synchapi.h>
 
 // 队列与锁
 std::queue<CameraFrame> displayQueue;
@@ -19,7 +25,7 @@ std::mutex mtxStitch;
 std::condition_variable cvRecord;
 // 条件变量：用于唤醒拼接线程
 std::condition_variable cvStitch;
-                          
+
 // 控制变量
 std::atomic<bool> isRunning{true};
 
@@ -38,9 +44,12 @@ int isInitialFrameFrenquncy = 0; // 单次初始化帧率
 cv::TickMeter tmInitFrameFrenquncy;
 vector<double> totalTimeForInitFrameFrenquncy = {};
 double initialFrameFrenquncy = 20;
+vector<vector<int>> image_link;
+
+int cameraCount = 2; // 摄像头数量，默认2
 void recordThread() {
   std::unique_ptr<cv::VideoWriter> writer; // 初始为空
-               
+
   std::vector<cv::Mat> localBatch;
   localBatch.reserve(RECORD_Q_MAX);
   cv::Size actualSize1(1920, 1080); // 目标尺寸，必须是偶数
@@ -54,7 +63,7 @@ void recordThread() {
 
       if (!isRunning && recordQueue.empty())
         break;
-      if (!writer) {    
+      if (!writer) {
         // 以第一帧的实际尺寸作为视频标准
         int safeWidth = recordQueue.front().cols & ~1; // 位运算，快速取偶数
         int safeHeight = recordQueue.front().rows & ~1;
@@ -146,6 +155,46 @@ double calculateTrimmedFPS(std::vector<double> &timings) {
 
   // 依然建议做一个合理的范围限制 (例如 0.1 到 120.0)
   return std::max(0.1, std::min(fps, 120.0));
+}
+bool loadConfig(const std::string &filename) {
+
+  std::ifstream infile(filename);
+  if (!infile.is_open()) {
+    std::cerr << "错误：无法打开配置文件 " << filename << std::endl;
+    return false;
+  }
+
+  std::string line;
+  // 假设 txt 文件第一行是 image_link 的数据
+  if (std::getline(infile, line)) {
+    std::stringstream ss(line);
+    char ch; // 用于读取 { { } } , 这些字符
+    int val;
+
+    // 简单的解析逻辑：读取类似 {{1, 2}, {3}} 格式的数据
+    // 注意：这是简化版解析，要求文件格式非常规范
+    image_link.clear();
+    std::vector<int> tempRow;
+
+    while (ss >> ch) {
+      if (ch == '{') {
+        tempRow.clear(); // 开始新的一行数据
+      } else if (ch == '}') {
+        // 如果 tempRow 不为空，说明这是一个完整的行，加入 image_link
+        if (!tempRow.empty()) {
+          image_link.push_back(tempRow);
+          tempRow.clear();
+        }
+      } else if (std::isdigit(ch) || ch == '-') {
+        ss.putback(ch); // 把数字放回流中
+        ss >> val;      // 读取完整的整数
+        tempRow.push_back(val);
+      }
+    }
+  }
+  infile.close();
+
+  return true;
 }
 void videoStitch(CameraFrame cameraFrame) {
   tmInitFrameFrenquncy.reset(); // 归零，清空之前所有帧的记录
@@ -248,12 +297,84 @@ void stitchThreadFunc() {
 }
 
 void captureThread() {
-  cv::VideoCapture cap1(1);
-  cv::VideoCapture cap2(2);
+  std::vector<cv::VideoCapture> caps;
+  std::vector<std::pair<std::string, int>> backends = {
+      {"CAP_ANY", cv::CAP_ANY},
+      {"CAP_MSMF", cv::CAP_MSMF},
+      {"CAP_DSHOW", cv::CAP_DSHOW}};
+  std::vector<int> deviceIndices;
+  auto backend = backends[2];
+  const int probeLimit = 6;
+  const int warmupReads = 5;
+  const int targetWidth = 640;
+  const int targetHeight = 480;
+  const int targetFps = 30;
+  const int targetFourcc = cv::VideoWriter::fourcc('M', 'J', 'P', 'G');
 
+  std::cout << "\n===== backend: " << backend.first << " =====\n";
+  for (int i = 0; i < probeLimit && static_cast<int>(caps.size()) < cameraCount;
+       ++i) {
+    cv::VideoCapture cap(i+1, backend.second);
+    bool opened = cap.isOpened();
+    std::cout << "index=" << i << ", opened=" << opened;
+    if (!opened) {
+      std::cout << std::endl;
+      std::this_thread::sleep_for(std::chrono::seconds(1));
+      continue;
+    }
+
+    cap.set(cv::CAP_PROP_FOURCC, targetFourcc);
+    cap.set(cv::CAP_PROP_FRAME_WIDTH, targetWidth);
+    cap.set(cv::CAP_PROP_FRAME_HEIGHT, targetHeight);
+    cap.set(cv::CAP_PROP_FPS, targetFps);
+
+    double actualWidth = cap.get(cv::CAP_PROP_FRAME_WIDTH);
+    double actualHeight = cap.get(cv::CAP_PROP_FRAME_HEIGHT);
+    double actualFps = cap.get(cv::CAP_PROP_FPS);
+
+
+    cv::Mat frame;
+    bool gotValidFrame = false;
+    for (int attempt = 0; attempt < warmupReads; ++attempt) {
+      bool ret = cap.read(frame);
+      if (ret && !frame.empty()) {
+        gotValidFrame = true;
+        break;
+      }
+      std::this_thread::sleep_for(std::chrono::milliseconds(100));
+    }
+
+    std::cout << ", read=" << gotValidFrame << ", size=" << actualWidth << "x"
+              << actualHeight << ", fps=" << actualFps << std::endl;
+
+    if (gotValidFrame) {
+      caps.push_back(std::move(cap));
+      deviceIndices.push_back(i);
+    } else {
+      cap.release();
+      std::cout << ", frame empty";
+      return;
+    }
+    std::cout << std::endl;
+    std::this_thread::sleep_for(std::chrono::seconds(1));
+  }
+
+  if (static_cast<int>(caps.size()) != cameraCount) {
+    std::cerr << "警告：请求 " << cameraCount << " 路摄像头，实际只稳定打开了 "
+              << caps.size() << " 路" << std::endl;
+  }
+  cout<<"实际打开的摄像头数量: " <<deviceIndices.size()<<endl;
+
+  CameraFrame cf;
+  cf.num = caps.size();
+  cf.img.resize(caps.size()); // 根据成功打开的摄像头数量调整 img 容器大小
+  cf.image_link = image_link;
   while (isRunning) {
-    CameraFrame cf;
-    if (cap1.read(cf.img[1]) && cap2.read(cf.img[0])) {
+
+    for (int i = 0; i < caps.size(); i++) {
+      caps[i].read(cf.img[i]);
+    }
+    if (cf.img.size() == cameraCount) {
       std::this_thread::sleep_for(std::chrono::milliseconds(5));
       // 1. 分发给显示队列 (尽量轻量)
       {
@@ -267,6 +388,7 @@ void captureThread() {
       {
         std::lock_guard<std::mutex> lock(mtxStitch);
         CameraFrame stitchTask;
+        cf.image_link = image_link;
         stitchTask.deepCopyFrom(cf);
 
         if (stitchQueue.size() > 10)
@@ -279,13 +401,88 @@ void captureThread() {
   }
 }
 
+void printCameraProperties(VideoCapture &cap) {
+  cout << "摄像头参数信息:" << endl;
+  cout << "-----------------------------" << endl;
+
+  // 获取并打印各种摄像头参数
+  cout << "宽度: " << cap.get(CAP_PROP_FRAME_WIDTH) << " 像素" << endl;
+  cout << "高度: " << cap.get(CAP_PROP_FRAME_HEIGHT) << " 像素" << endl;
+  cout << "帧率: " << cap.get(CAP_PROP_FPS) << " fps" << endl;
+  cout << "亮度: " << cap.get(CAP_PROP_BRIGHTNESS) << endl;
+  cout << "对比度: " << cap.get(CAP_PROP_CONTRAST) << endl;
+  cout << "饱和度: " << cap.get(CAP_PROP_SATURATION) << endl;
+  cout << "色调: " << cap.get(CAP_PROP_HUE) << endl;
+  cout << "增益: " << cap.get(CAP_PROP_GAIN) << endl;
+  cout << "曝光: " << cap.get(CAP_PROP_EXPOSURE) << endl;
+
+  // 获取支持的摄像头参数范围
+  cout << "\n支持的参数范围:" << endl;
+  cout << "亮度范围: " << cap.get(CAP_PROP_BRIGHTNESS) << " (可能不可靠)"
+       << endl;
+
+  cout << "-----------------------------" << endl;
+}
+
+std::vector<cv::Mat>
+inspectAllCamerasAndCaptureOneFrame(int maxProbeIndex = 10) {
+  std::vector<cv::Mat> frames;
+
+  for (int deviceIndex = 0; deviceIndex <= maxProbeIndex; ++deviceIndex) {
+    cv::VideoCapture cap(deviceIndex);
+    if (!cap.isOpened()) {
+      std::cout << "摄像头索引 " << deviceIndex << " 无法打开" << std::endl;
+      continue;
+    }
+
+    cv::Mat frame;
+    bool ok = cap.read(frame);
+    if (!ok || frame.empty()) {
+      std::cout << "摄像头索引 " << deviceIndex << " 打开成功，但抓帧失败"
+                << std::endl;
+      cap.release();
+      continue;
+    }
+
+    std::cout << "摄像头索引 " << deviceIndex << " 可用，已抓取一帧"
+              << std::endl;
+    frames.push_back(frame.clone());
+
+    const std::string windowName =
+        "Inspect Camera " + std::to_string(deviceIndex);
+    cv::namedWindow(windowName);
+    cv::imshow(windowName, frame);
+    cv::waitKey(1);
+
+    cap.release();
+  }
+
+  std::cout << "调试窗口将保留 10 秒，便于查看摄像头画面" << std::endl;
+  std::this_thread::sleep_for(std::chrono::seconds(10));
+  cv::destroyAllWindows();
+
+  return frames;
+}
+
 int main() {
-  // 启动线程
+  std::cout << "请输入摄像头数量（默认为2）: ";
+  std::cin >> cameraCount;
+  if (cameraCount <= 0 || cameraCount > 10) {
+    std::cerr << "摄像头数量不合法，使用默认值2" << std::endl;
+    return -1;
+  }
+  String imageLinkPath = "./code/image_link.txt";
+  loadConfig(imageLinkPath);
+  // auto frames=inspectAllCamerasAndCaptureOneFrame(10);
+  // 寻找所有可用摄像头并抓取一帧进行显示，调试用
+  //  启动线程
   std::thread tCap(captureThread);
   std::thread tStitch(stitchThreadFunc);
   std::thread tRecord(recordThread);
-  cv::namedWindow("Camera 1");
-  cv::namedWindow("Camera 2");
+
+  for (int i = 1; i <= cameraCount; i++) {
+    cv::namedWindow("Camera " + std::to_string(i));
+  }
 
   while (isRunning) {
     CameraFrame currentTask;
@@ -301,6 +498,7 @@ int main() {
       }
     }
 
+    // 显示拼接帧
     cv::Mat preview;
     {
       std::lock_guard<std::mutex> lock(mtxPreview);
@@ -314,8 +512,14 @@ int main() {
     }
 
     if (hasData) {
-      cv::imshow("Camera 1", currentTask.img[0]);
-      cv::imshow("Camera 2", currentTask.img[1]);
+      // 遍历显示
+      for (int i = 1; i <= cameraCount; i++) {
+        // 生成对应的窗口名称，必须和 cv::namedWindow 时的名字一致
+        std::string windowName = "Camera " + std::to_string(i);
+        if (i - 1 < currentTask.img.size()) {
+          cv::imshow(windowName, currentTask.img[i - 1]);
+        }
+      }
     }
 
     int key = cv::waitKey(1);
